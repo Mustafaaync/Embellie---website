@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Embellie</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="Assets/css/all.min.css" />
+  <link rel="stylesheet" href="Assets/css/style.css" />
+</head>
+<body>
+  <header>
+    <a href="#" class="logo">
+      <h1>Emb<span>ellie</span></h1>
+    </a>
+
+    <nav class="nav" id="nav-menu">
+      <a href="#" class="header_close" id="close-menu">
+        <i class="fa-solid fa-x"></i>
+      </a>
+      <ul class="nav_list">
+        <li class="nav_item"><a href="#" class="nav_link">HOME</a></li>
+        <li class="nav_item"><a href="#" class="nav_link">COLLECTION</a></li>
+        <li class="nav_item"><a href="#" class="nav_link">CATEGORIES</a></li>
+        <li class="nav_item"><a href="#" class="nav_link">GALERIES</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav_actions">
+      <a href="#" class="Sign-Up">Sign up</a>
+
+      <!-- language dropdown -->
+      <div class="language-dropdown">
+        <button id="lang-btn">EN ▼</button>
+        <ul id="lang-list" class="hidden">
+          <li data-lang="EN">English</li>
+          <li data-lang="TR">Türkçe</li>
+          <li data-lang="FR">Français</li>
+        </ul>
+      </div>
+    </div>
+
+    <a href="#" class="header_toggle" id="toggle-menu">
+      <i class="fa-solid fa-bars"></i>
+    </a>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section">
+    <div class="hero-text">
+      <h1 class="hero-title">
+        Classy Products <br />
+        for your Home <br />
+        Decoration
+      </h1>
+      <p class="hero-subtitle">
+        Any home decor elements you are looking <br />
+        for is available here
+      </p>
+      <div class="hero-actions">
+        <a href="#" class="btn">Shop Now</a>
+        <a href="#" class="play-btn">
+          <i class="fa-regular fa-circle-play"></i>
+        </a>
+        <a href="#" class="btn-link">Watch Video</a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="Assets/img/ceramic-vesa.png" alt="Ceramic Vase" />
+    </div>
+  </section>
+
+  <!-- CONTENT WRAPPER -->
+  <div class="content-wrapper">
+    <div class="left-side">
+      <div class="counter_container">
+        <div class="counter"><span id="count">0%</span></div>
+        <div class="count-title"><h1>Decoration <br />Products</h1></div>
+      </div>
+      <div class="counter_container">
+        <div class="counter"><span id="count">0%</span></div>
+        <div class="count-title"><h1>Years <br />Experience</h1></div>
+      </div>
+      <div class="counter_container">
+        <div class="counter"><span id="count">0%</span></div>
+        <div class="count-title"><h1>Years <br />Experience</h1></div>
+      </div>
+    </div>
+
+    <div class="right-side">
+      <div class="product-box">
+        <h3 class="product-name">Antique Vast</h3>
+        <div class="quantity-control">
+          <button class="decrease">-</button>
+          <span class="quantity">1</span>
+          <button class="increase">+</button>
+        </div>
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="Assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,349 @@
+/* ============================= */
+/* ===== GLOBAL STYLES ===== */
+/* ============================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+  text-decoration: none;
+  list-style: none;
+}
+
+body {
+  background-color: whitesmoke;
+}
+
+/* ============================= */
+/* ===== HEADER STYLES ===== */
+/* ============================= */
+header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 1rem 0;
+  box-shadow: 0px 15px 10px -15px #111;
+}
+
+.logo h1 {
+  color: rgb(66, 66, 65);
+  font-weight: bolder;
+}
+.logo h1 span {
+  color: rgb(150, 136, 100);
+}
+
+.nav_list {
+  display: flex;
+  align-items: center;
+}
+.nav_link {
+  padding: 10px;
+  font-size: 15px;
+  font-weight: bolder;
+  color: rgb(66, 66, 65);
+  transition: color 0.3s;
+}
+.nav_link:hover {
+  color: rgb(150, 136, 100);
+}
+
+.header_toggle,
+.header_close {
+  display: none;
+}
+
+.nav_actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.Sign-Up {
+  background-color: rgb(66, 66, 65);
+  color: #e6e6e6;
+  padding: 0.5rem 1.1rem;
+  font-weight: 500;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  transition: background-color 0.2s;
+}
+.Sign-Up:hover {
+  background-color: rgb(50, 50, 50);
+}
+
+/* ============================= */
+/* ===== LANGUAGE DROPDOWN ===== */
+/* ============================= */
+.language-dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.language-dropdown button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 5px;
+  background-color: rgb(66, 66, 65);
+  color: #e6e6e6;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  font-size: 0.9rem;
+}
+.language-dropdown button:hover {
+  background-color: rgb(50, 50, 50);
+}
+
+.language-dropdown ul {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: rgb(66, 66, 65);
+  list-style: none;
+  margin: 5px 0 0 0;
+  border-radius: 5px;
+  min-width: 100px;
+  z-index: 100;
+  overflow: hidden;
+  padding: 0;
+}
+
+.language-dropdown ul li {
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  color: #e6e6e6;
+  border-radius: 5px;
+  transition: background-color 0.2s;
+}
+.language-dropdown ul li:hover {
+  background-color: rgb(50, 50, 50);
+}
+
+.hidden {
+  display: none;
+}
+
+/* ============================= */
+/* ===== RESPONSIVE HEADER ===== */
+/* ============================= */
+@media (max-width: 760px) {
+  header {
+    height: 48px;
+    justify-content: space-between;
+    padding: 0 28px;
+  }
+  .header_toggle {
+    display: inline;
+    font-size: 24px;
+    color: #1a1b21;
+  }
+  .header_close {
+    position: absolute;
+    right: 24px;
+    display: block;
+    font-size: 24px;
+    color: #1a1b21;
+  }
+  .header_close:hover {
+    color: rgb(150, 136, 100);
+  }
+  nav {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 60%;
+    height: 100vh;
+    background: whitesmoke;
+    box-shadow: 0px 15px 10px -15px #111;
+    padding: 24px 0;
+    z-index: 100;
+    transition: 0.5s;
+  }
+  .nav_list {
+    flex-direction: column;
+  }
+  .nav_item {
+    margin: 2rem 0;
+  }
+  .show {
+    right: 0;
+  }
+  .nav_actions {
+    display: none;
+  }
+}
+
+/* ============================= */
+/* ===== COMMON CONTAINERS ===== */
+/* ============================= */
+.hero-section,
+.content-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px 30px;
+  box-sizing: border-box;
+}
+
+/* ============================= */
+/* ===== HERO SECTION ===== */
+/* ============================= */
+.hero-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 3rem;
+}
+
+.hero-text .hero-title {
+  font-size: 3rem;
+}
+
+.hero-text .hero-subtitle {
+  color: #909090;
+  margin-top: 10px;
+  font-size: 21px;
+}
+
+.hero-actions {
+  margin-top: 1.5rem;
+}
+
+.hero-actions .btn,
+.hero-actions .btn-link {
+  background-color: #424241;
+  color: white;
+  padding: 8px;
+  text-decoration: none;
+  margin-left: 4px;
+  transition: all 0.5s ease-in;
+}
+.hero-actions .btn:hover,
+.hero-actions .btn-link:hover {
+  background-color: rgb(50, 50, 50);
+  border-radius: 5px;
+}
+
+.hero-actions .play-btn {
+  color: #424241;
+  margin-left: 4px;
+}
+
+.hero-image img {
+  width: 60%;
+  float: right;
+}
+
+/* ============================= */
+/* ===== CONTENT WRAPPER ===== */
+/* ============================= */
+.content-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.left-side,
+.right-side {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+}
+
+/* ===== COUNTERS ===== */
+.counter {
+  display: inline-block;
+  font-size: 50px;
+  font-weight: bold;
+  color: #111;
+  line-height: 1;
+}
+.count-title {
+  color: #909090;
+}
+#count {
+  color: #424241;
+}
+
+/* ===== PRODUCT BOX ===== */
+.product-box {
+  background-color: #fff;
+  padding: 1rem;
+  border-radius: 10px;
+  border: 2px solid #966d44;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.product-name {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.quantity-control {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.quantity-control button {
+  padding: 0.3rem 0.7rem;
+  border: none;
+  border-radius: 5px;
+  background-color: #424241;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+.quantity-control button:hover {
+  background-color: #1a1b21;
+}
+
+.quantity {
+  min-width: 20px;
+  text-align: center;
+}
+
+.add-to-cart {
+  margin-top: 0.5rem;
+  padding: 0.5rem;
+  border: none;
+  border-radius: 5px;
+  background-color: #968864;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.5s ease-in;
+}
+.add-to-cart:hover {
+  background-color: #966d44;
+}
+
+/* ============================= */
+/* ===== RESPONSIVE STYLES ===== */
+/* ============================= */
+@media screen and (max-width: 860px) {
+  .hero-section {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .hero-image img {
+    float: none;
+  }
+  .content-wrapper {
+    flex-direction: column;
+  }
+  .product-box {
+    margin-top: 1.5rem;
+  }
+  .counter {
+    font-size: 40px;
+  }
+  .count-title h1 {
+    font-size: large;
+  }
+}
